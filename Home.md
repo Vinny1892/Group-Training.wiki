@@ -3,9 +3,9 @@
 ##  Primeiros Passos
  - abrir navegador em localhost:8080
  - preencher formulário de cadastro do administrador
- - no canto superior direito, clicar no botão painel
- - no canto clicar no botao modalidade e criar os formulario
- - (Opcional) acessar botao categoria no canto, e criar as categorias
+ - no menu superior superior direito, clicar no botão painel
+ - no menu lateral clicar no botao modalidade e preencher o formulario e  criar as modalidades
+ - (Opcional)no menu lateral acessar botao categoria e preencher o formulario e criar as categorias
  - A partir deste momento só os usuarios se cadastrarem e criarem suas salas nas devidas modalidades
 
 

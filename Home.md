@@ -9,8 +9,6 @@
  - A partir deste momento, os usuários podem se cadastrar e criarem suas salas nas devidas modalidades já cadastradas pelo administrador.
 
 
-.
-
 ## Em caso de erro na instalação do software 
  - Excluir a pasta redis-data
  - No terminal executar o comando ``` docker-compose  exec php artisan migrate:refresh ```

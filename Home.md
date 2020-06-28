@@ -7,7 +7,7 @@
  - no menu lateral do painel, clicar no botão modalidade e preencher o formulá criando modalidade;
  - (Opcional) no menu lateral do painel, acessar botão de categoria e preencher o formulário criando categoria;
  - A partir deste momento, os usuários podem se cadastrar e criarem suas salas nas devidas modalidades já cadastradas pelo administrador.
-.
+
 
 .
 

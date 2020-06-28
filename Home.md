@@ -1,6 +1,6 @@
 # WIKI GROUP TRAINING
 
-## 
+## Instalação
 
 
 

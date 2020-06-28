@@ -1,6 +1,6 @@
 # WIKI GROUP TRAINING
 
-## Instalação
+##  Primeiros Passos
  - abrir navegador em localhost:8080
  - preencher formulário de cadastro do administrador
  - no canto superior direito, clicar no botão painel

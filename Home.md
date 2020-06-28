@@ -1,7 +1,7 @@
 # WIKI GROUP TRAINING
 
 ##  Primeiros Passos
- - abrir navegador em localhost:8080 ou no dominio previamente cadastrado
+ - abrir navegador em localhost:8080 ou no dominio previamente configurado
  - preencher formulário de cadastro do administrador
  - no menu  superior direito, clicar no botão painel
  - no menu lateral clicar no botao modalidade e preencher o formulario e  criar as modalidades

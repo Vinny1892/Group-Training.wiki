@@ -5,7 +5,7 @@
  - preencher formulário de cadastro do administrador
  - no menu superior superior direito, clicar no botão painel
  - no menu lateral clicar no botao modalidade e preencher o formulario e  criar as modalidades
- - (Opcional)no menu lateral acessar botao categoria e preencher o formulario e criar as categorias
+ - (Opcional) no menu lateral acessar botao categoria e preencher o formulario e criar as categorias
  - A partir deste momento só os usuarios se cadastrarem e criarem suas salas nas devidas modalidades
 
 

@@ -1,11 +1,12 @@
 # WIKI GROUP TRAINING
 
-##Instalação
+## Instalação
  - abrir navegador em localhost:8080
  - preencher formulário de cadastro do administrador
  - no canto superior direito, clicar no botão painel
  - no canto clicar no botao modalidade e criar os formulario
- - (Opcional) acessar botao categoriae, e criar as categorias
+ - (Opcional) acessar botao categoria no canto, e criar as categorias
+ - A partir deste momento só os usuarios se cadastrarem e criarem suas salas nas devidas modalidades
 
 
 
